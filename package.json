@@ -1,0 +1,27 @@
+{
+  "name": "credflow-take-home-assessment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "test": "playwright test",
+  "test:smoke": "playwright test --grep @smoke",
+  "report": "playwright show-report"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1803amar/Credflow-take-home-assessment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/1803amar/Credflow-take-home-assessment/issues"
+  },
+  "homepage": "https://github.com/1803amar/Credflow-take-home-assessment#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "dotenv": "^18.0.10"
+  }
+}
