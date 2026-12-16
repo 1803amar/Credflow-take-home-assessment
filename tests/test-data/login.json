@@ -1,0 +1,7 @@
+[
+  { "name": "valid login", "tag": "@smoke", "username": "standard_user", "useValidPassword": true, "error": null },
+  { "name": "wrong password", "tag": "@regression", "username": "standard_user", "password": "wrong123", "error": "Epic sadface: Username and password do not match any user in this service" },
+  { "name": "empty username and password", "tag": "@regression", "username": "", "password": "", "error": "Epic sadface: Username is required" },
+  { "name": "empty password", "tag": "@regression", "username": "standard_user", "password": "", "error": "Epic sadface: Password is required" },
+  { "name": "locked out user", "tag": "@regression", "username": "locked_out_user", "useValidPassword": true, "error": "Epic sadface: Sorry, this user has been locked out." }
+]
