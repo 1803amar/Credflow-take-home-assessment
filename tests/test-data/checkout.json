@@ -1,0 +1,5 @@
+[
+  { "name": "missing first name", "firstName": "", "lastName": "Rao", "postalCode": "560001", "error": "Error: First Name is required" },
+  { "name": "missing last name", "firstName": "Asha", "lastName": "", "postalCode": "560001", "error": "Error: Last Name is required" },
+  { "name": "missing postal code", "firstName": "Asha", "lastName": "Rao", "postalCode": "", "error": "Error: Postal Code is required" }
+]

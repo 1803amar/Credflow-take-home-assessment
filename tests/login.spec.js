@@ -1,12 +1,10 @@
-const { test, expect } = require('@playwright/test');
-const { LoginPage } = require('./pages/LoginPage');
+const { test, expect } = require('./fixtures');
 const cases = require('./test-data/login.json');
 
 test.use({ storageState: { cookies: [], origins: [] } });
 
 for (const c of cases) {
-  test(`login: ${c.name} ${c.tag}`, async ({ page }) => {
-    const loginPage = new LoginPage(page);
+  test(`login: ${c.name} ${c.tag}`, async ({ page, loginPage }) => {
     await loginPage.goto();
 
     const password = c.useValidPassword ? process.env.SAUCE_PASSWORD : c.password;
